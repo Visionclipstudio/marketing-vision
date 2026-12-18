@@ -212,6 +212,11 @@ These are creators' experiences, not evidence. Test them before turning them int
 - **Search phrase:** put the phrase a buyer would type into search in the first line of the caption. Don't use hidden text in the video.
 - **The first hour after "yes":** contract, welcome document, call date and next step, so the buyer doesn't doubt the decision.
 - **Bringing customers back (local venues):** a phone wallet card that appears near the venue. Only with consent.
+- **Bundles + bonuses:** one offer in 3 bundles (basic / recommended / everything), each with visible saved value and gifts; a real deadline (early price until a date). Deadlines and values only if they are true.
+- **Comment-for-a-freebie magnet:** show the result (template, breakdown, planner) for 3 s, then "Comment <WORD>". One word, deliver by DM right away.
+- **Cut out the middleman:** if the client sells direct from the source, show how the industry works plus proof of testing (factory, numbers). Every claim needs a source.
+- **Content that is the ad:** a test or prop in the first second, a conversation, only then the product and the page with the price. Formats: [claude-video-editor](https://github.com/Visionclipstudio/claude-video-editor) `reel-formats`.
+- **Time-bound challenge:** 30 days starting on the 1st as an offer (a group that starts together).
 
 ## Check before handover (all ✓, otherwise fix)
 - [ ] Every price, date, deadline and number has a source and a check date; the rest is marked `[verify]`.
